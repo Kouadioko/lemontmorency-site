@@ -9,7 +9,7 @@
 
   <!-- SEO META TAGS -->
   <meta name="description" content="Le Montmorency — Bistro ivoirien à Yopougon Sicogi, Abidjan. Spécialités de braisés, sauces ivoiriennes et boissons. Ouvert du mardi au dimanche. Réservation : +225 07 49 93 35 32">
-  <meta name="keywords" content="restaurant Abidjan, bistro ivoirien, braisé Yopougon, maquis Abidjan, poisson braisé Abidjan, restaurant Sicogi, cuisine ivoirienne, Le Montmorency, pintade braisée, attiéké alloco">
+  <meta name="keywords" content="restaurant Abidjan, bistro ivoirien, braisé Yopougon, maquis Abidjan, poisson braisé Abidjan, restaurant Sicogi, cuisine ivoirienne, Le Montmorency, poulet braisé, sauce gombo, attiéké">
   <meta name="author" content="Le Montmorency">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lemontmorency.ci">
@@ -23,7 +23,7 @@
   <!-- OPEN GRAPH (Facebook, WhatsApp, Instagram) -->
   <meta property="og:type" content="restaurant">
   <meta property="og:title" content="Le Montmorency — Bistro ivoirien · Abidjan">
-  <meta property="og:description" content="Braisés, sauces et bonne humeur au cœur de Yopougon Sicogi. Poisson braisé, poulet pondeuse, pintade, lapin. Ouvert mar–dim.">
+  <meta property="og:description" content="Braisés, sauces et bonne humeur au cœur de Yopougon Sicogi. Poisson braisé, poulet pondeuse, sauces gombo et graine. Ouvert mar–dim.">
   <meta property="og:url" content="https://lemontmorency.ci">
   <meta property="og:locale" content="fr_CI">
   <meta property="og:site_name" content="Le Montmorency">
@@ -48,7 +48,7 @@
     "url": "https://lemontmorency.ci",
     "telephone": "+2250749933532",
     "cuisines": "Ivoirienne, Africaine",
-    "priceRange": "500 FCFA - 10000 FCFA",
+    "priceRange": "300 FCFA - 7000 FCFA",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Sicogi, à côté de l'École Sicogi 1",
@@ -217,7 +217,9 @@
   .boisson-item { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 0.5px solid rgba(212,83,42,0.06); }
   .boisson-item:last-child { border-bottom: none; }
   .boisson-name { font-size: 0.85rem; color: var(--cream); }
-  .boisson-price { font-size: 0.75rem; color: var(--orange-light); }
+  .boisson-price { font-size: 0.75rem; color: var(--orange-light); white-space: nowrap; padding-left: 0.8rem; }
+  .boisson-titre { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); margin: 1.2rem 0 0.3rem; }
+  .boisson-titre:first-child { margin-top: 0; }
 
   /* AMBIANCE */
   .ambiance { padding: 6rem 3rem; text-align: center; }
@@ -546,25 +548,24 @@
       <div class="menu-item avec-photo">
         <img class="menu-item-photo" src="poisson-braise.jpg" width="400" height="400" loading="lazy" alt="Poisson braisé entier, servi avec oignons, tomates et sauce">
         <div>
-          <div class="menu-item-header"><span class="menu-item-name">Poisson braisé</span><span class="menu-item-price">4 000 – 7 000 FCFA</span></div>
+          <div class="menu-item-header"><span class="menu-item-name">Poisson braisé</span><span class="menu-item-price">3 000 – 7 000 FCFA</span></div>
           <p class="menu-item-desc">Braisé, sauté ou en soupe selon votre envie</p>
-          <p class="menu-item-note">Prix variable selon la taille</p>
+          <p class="menu-item-note">Selon la taille : 3 000 · 4 000 · 5 000 · 6 500 · 7 000</p>
         </div>
       </div>
       <div class="menu-item">
         <div class="menu-item-header"><span class="menu-item-name">Poulet pondeuse</span><span class="menu-item-price">7 000 FCFA</span></div>
-        <p class="menu-item-desc">Poulet fermier braisé, accompagné d'attiéké et d'alloco</p>
+        <p class="menu-item-desc">Poulet fermier braisé</p>
+        <p class="menu-item-note">Demi-poulet : 3 500 FCFA</p>
       </div>
       <div class="menu-item">
-        <div class="menu-item-header"><span class="menu-item-name">Pintade</span><span class="menu-item-price">10 000 FCFA</span></div>
-        <p class="menu-item-desc">Pintade braisée, sautée ou en soupe, avec attiéké et alloco</p>
+        <div class="menu-item-header"><span class="menu-item-name">Poulet de chair</span><span class="menu-item-price">5 000 FCFA</span></div>
+        <p class="menu-item-desc">Poulet braisé</p>
+        <p class="menu-item-note">Demi-poulet : 2 500 FCFA</p>
       </div>
       <div class="menu-item">
-        <div class="menu-item-header"><span class="menu-item-name">Lapin</span><span class="menu-item-price">10 000 FCFA</span></div>
-        <p class="menu-item-desc">Lapin braisé, sauté ou en soupe, avec attiéké et alloco</p>
-      </div>
-      <div class="menu-item full">
-        <p class="menu-item-note">Tous nos plats sont braisés, sautés ou en soupe — accompagnés d'attiéké et d'alloco</p>
+        <div class="menu-item-header"><span class="menu-item-name">Accompagnements</span><span class="menu-item-price">100 – 500 FCFA</span></div>
+        <p class="menu-item-desc">Boule d'attiéké 100 · Gbailai 100 · Plat de riz 500</p>
       </div>
     </div>
   </div>
@@ -593,22 +594,25 @@
           <p class="menu-item-desc">Cabri mijoté - avec attiéké</p>
         </div>
       </div>
-      <div class="menu-item">
-        <p class="menu-item-note" style="padding-top:0.3rem;">Nos plats sont accompagnés de placali, de riz et d'attiéké</p>
+      <div class="menu-item full">
+        <p class="menu-item-note" style="padding-top:0.3rem;">Servies avec placali — portions à 1 000, 1 500, 2 000 ou 3 000 FCFA</p>
       </div>
     </div>
   </div>
 
   <div id="menu-riz" style="display:none">
-    <div class="plat-vedette">
-      <div class="plat-photo">
-        <img src="riz-soumara.jpg" width="700" height="700" loading="lazy" alt="Riz Soumara Lafri — riz au soumara servi avec sa viande mijotée">
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="menu-item-header"><span class="menu-item-name">Tchep</span><span class="menu-item-price">1 000 – 2 000 FCFA</span></div>
+        <p class="menu-item-note">Portions à 1 000 · 1 500 · 2 000</p>
       </div>
-      <div class="plat-infos">
-        <span class="plat-jour">Tous les mardis</span>
-        <div class="menu-item-header"><span class="menu-item-name">Riz Soumara Lafri</span><span class="menu-item-price">1 500 FCFA</span></div>
-        <p class="menu-item-desc">Le plat du mardi, préparé au soumara</p>
-        <p class="menu-item-note">Servi uniquement le mardi</p>
+      <div class="menu-item">
+        <div class="menu-item-header"><span class="menu-item-name">Riz sauce poisson</span><span class="menu-item-price">1 000 – 2 000 FCFA</span></div>
+        <p class="menu-item-note">Portions à 1 000 · 1 500 · 2 000</p>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-header"><span class="menu-item-name">Plat de riz</span><span class="menu-item-price">500 FCFA</span></div>
+        <p class="menu-item-desc">Riz blanc en accompagnement</p>
       </div>
     </div>
   </div>
@@ -617,26 +621,56 @@
     <div class="menu-single">
       <div class="boissons-grid">
         <div class="boisson-col">
-          <div class="boisson-item"><span class="boisson-name">Bock</span><span class="boisson-price">600 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Beaufort</span><span class="boisson-price">600 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Castel</span><span class="boisson-price">500 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Sucrerie</span><span class="boisson-price">600 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Chill</span><span class="boisson-price">500 FCFA</span></div>
-        </div>
-        <div class="boisson-col">
-          <div class="boisson-item"><span class="boisson-name">Guiness</span><span class="boisson-price">500 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Guiness grand</span><span class="boisson-price">1 200 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Guiness petit kit</span><span class="boisson-price">1 500 FCFA</span></div>
+          <div class="boisson-titre">Bières</div>
+          <div class="boisson-item"><span class="boisson-name">Budweiser</span><span class="boisson-price">1 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Grande Guinness</span><span class="boisson-price">1 200 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Petite Guinness</span><span class="boisson-price">800 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Beaufort</span><span class="boisson-price">700 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Heineken</span><span class="boisson-price">700 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Desperados</span><span class="boisson-price">700 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Bock 66</span><span class="boisson-price">600 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Castel</span><span class="boisson-price">600 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Doppel</span><span class="boisson-price">600 FCFA</span></div>
           <div class="boisson-item"><span class="boisson-name">Ivoire Black</span><span class="boisson-price">500 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Ivoire Bleu</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Ivoire Bleue</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Chill</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Tequila</span><span class="boisson-price">500 FCFA</span></div>
         </div>
         <div class="boisson-col">
+          <div class="boisson-titre">Sucreries &amp; softs</div>
+          <div class="boisson-item"><span class="boisson-name">Orangina</span><span class="boisson-price">800 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Coca-Cola</span><span class="boisson-price">600 FCFA</span></div>
           <div class="boisson-item"><span class="boisson-name">Malta</span><span class="boisson-price">600 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Heineken le kit</span><span class="boisson-price">2 000 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Desperados le kit</span><span class="boisson-price">2 000 FCFA</span></div>
-          <div class="boisson-item"><span class="boisson-name">Eau de source</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Racine</span><span class="boisson-price">600 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Racine forte</span><span class="boisson-price">700 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Sucrerie 50</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Sucrerie</span><span class="boisson-price">300 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Eau minérale Céleste</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Doppel Energie</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Rhino</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Codys Energie</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Café</span><span class="boisson-price">500 FCFA</span></div>
+        </div>
+        <div class="boisson-col">
+          <div class="boisson-titre">Les kits</div>
+          <div class="boisson-item"><span class="boisson-name">Kit Budweiser</span><span class="boisson-price">2 500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Kit Heineken</span><span class="boisson-price">2 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Kit Desperados</span><span class="boisson-price">2 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Kit Petite Guinness</span><span class="boisson-price">1 500 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Kit sucrerie 33</span><span class="boisson-price">500 FCFA</span></div>
+          <div class="boisson-titre">Vins</div>
+          <div class="boisson-item"><span class="boisson-name">Vin rouge Blaissac</span><span class="boisson-price">7 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Vin rouge Ventoux</span><span class="boisson-price">5 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Vin rosé</span><span class="boisson-price">5 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Grand vin Valpière</span><span class="boisson-price">2 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Petit vin Valpière</span><span class="boisson-price">1 000 FCFA</span></div>
+          <div class="boisson-titre">Spiritueux · la bouteille</div>
+          <div class="boisson-item"><span class="boisson-name">Whisky Ballantine's</span><span class="boisson-price">30 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Whisky Jack Daniel's</span><span class="boisson-price">30 000 FCFA</span></div>
+          <div class="boisson-item"><span class="boisson-name">Baileys</span><span class="boisson-price">25 000 FCFA</span></div>
         </div>
       </div>
+      <p class="menu-item-note" style="text-align:center;padding:1rem;">Prix en francs CFA, toutes taxes comprises</p>
     </div>
   </div>
 </section>
